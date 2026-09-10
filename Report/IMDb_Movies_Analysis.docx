@@ -1,0 +1,193 @@
+IMDb MOVIES – SQL DATA ANALYSIS
+
+PROJECT REPORT
+
+
+1. PROJECT OBJECTIVE
+
+The objective of this project is to analyze IMDb movie and director data using SQL. The analysis focuses on movie counts, director information, popularity, revenue, ratings, and director-level performance.
+
+
+2. TOOLS USED
+
+• MySQL
+• MySQL Workbench
+• Python
+• VS Code
+
+
+3. DATASET OVERVIEW
+
+The dataset contains two related tables:
+
+Movies Table:
+Contains movie details such as movie ID, original title, budget, popularity, release date, revenue, title, vote average, vote count, overview, tagline, UID, and director ID.
+
+Directors Table:
+Contains director information such as name, ID, gender, UID, and department.
+
+The Movies and Directors tables are related using the Director ID.
+
+
+4. SQL ANALYSIS AND RESULTS
+
+
+A. Get all data about movies
+
+SQL Objective:
+Retrieve all available records from the Movies table.
+
+Result:
+The query successfully retrieved all movie records.
+
+Total movie records available: 47.
+
+
+B. Get all data about directors
+
+SQL Objective:
+Retrieve all available records from the Directors table.
+
+Result:
+The query successfully retrieved all director records.
+
+Total director records available: 2,349.
+
+
+C. Check how many movies are present in IMDb
+
+Result:
+
+Total number of movies: 47.
+
+
+D. Find James Cameron, Luc Besson and John Woo
+
+Result:
+
+James Cameron – Director ID: 4762
+Luc Besson – Director ID: 4949
+John Woo – Director ID: 4893
+
+
+E. Find all directors with name starting with S
+
+Result:
+
+The query retrieved directors whose names start with the letter "S".
+
+Examples from the result include:
+
+• Sam Mendes
+• Sam Raimi
+• Shane Black
+• Steven Spielberg
+• Stephen Sommers
+• Shawn Levy
+• Steven Soderbergh
+• Spike Jonze
+
+The complete query output is available in the project output file.
+
+
+F. Count female directors
+
+Result:
+
+Total number of female directors: 150.
+
+
+G. Find the 10th female director
+
+Result:
+
+The 10th female director based on Director ID ordering is:
+
+Angelina Jolie
+
+
+H. Find the 3 most popular movies
+
+Result:
+
+1. Jurassic World – Popularity: 418
+2. Captain America: Civil War – Popularity: 198
+3. Avatar – Popularity: 150
+
+
+I. Find the 3 most bankable movies
+
+Result:
+
+1. Avatar – Revenue: 2,787,965,087
+2. Titanic – Revenue: 1,845,034,188
+3. The Avengers – Revenue: 1,519,557,910
+
+
+J. Find the most awarded average vote since January 1, 2000
+
+Result:
+
+The Dark Knight Rises
+Vote Average: 7.6
+Release Date: 2012-07-16
+
+
+K. Find the movie(s) directed by Brenda Chapman
+
+Result:
+
+No records found in the available Movies dataset for Brenda Chapman.
+
+Brenda Chapman is present in the Directors table, but there is no movie record linked to her Director ID in the available Movies dataset.
+
+
+L. Find the director who made the most movies
+
+Result:
+
+Gore Verbinski – 3 movies
+
+
+M. Find the most bankable director
+
+Result:
+
+James Cameron – Total Revenue: 4,632,999,275
+
+
+5. KEY FINDINGS
+
+• The available IMDb dataset contains 47 movie records and 2,349 director records.
+
+• There are 150 female directors in the Directors table.
+
+• Jurassic World is the most popular movie in the available dataset based on the popularity score.
+
+• Avatar generated the highest revenue among the available movies.
+
+• James Cameron has the highest total revenue among the directors in the available movie dataset.
+
+• Gore Verbinski directed the highest number of movies in the available dataset, with 3 movies.
+
+• The analysis shows that movie popularity and revenue can be used to identify commercially successful movies, while director-level revenue helps identify financially successful directors.
+
+
+6. CONCLUSION
+
+This project provided practical experience in analyzing relational movie and director data using SQL. Different SQL concepts such as SELECT, WHERE, LIKE, COUNT, ORDER BY, LIMIT, JOIN, GROUP BY, and aggregate functions were used to answer business and analytical questions.
+
+The analysis helped identify popular movies, high-revenue movies, female directors, directors with multiple movies, and the most financially successful director in the available dataset.
+
+Overall, the project demonstrates how SQL can be used to extract meaningful insights from structured movie data and support data-driven analysis.
+
+
+7. PROJECT OUTPUT
+
+The SQL queries and their corresponding results are saved separately in:
+
+Output/imdb_movies_output.txt
+
+The SQL queries used for the analysis are saved in:
+
+SQL/imdb_movies_queries.sql
