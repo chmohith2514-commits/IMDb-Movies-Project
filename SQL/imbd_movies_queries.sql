@@ -1,8 +1,8 @@
 -- A) Get all data about movies
-SELECT *FROM movies;
+SELECT * FROM movies;
 
 -- B) Get all data about directors
-SELECT *FROM directors;
+SELECT * FROM directors;
 
 -- C) Check how many movies are present in IMDb
 SELECT COUNT(*) AS total_movies
